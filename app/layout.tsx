@@ -17,9 +17,9 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "Atlas Longevity | Premium Wellness & Longevity Coaching",
+  title: "Naya's Wellness | Longevity · Biohacking · Emotional healing · Moroccan wellness",
   description:
-    "Atlas Longevity helps successful professionals reclaim vitality, emotional freedom, and peak performance through Functional Diagnostic Nutrition, biohacking, heart-brain coherence, and luxury Morocco wellness retreats.",
+    "Naya's Wellness helps successful professionals reclaim vitality, emotional freedom, and peak performance through Functional Diagnostic Nutrition, biohacking, heart-brain coherence, and luxury Morocco wellness retreats.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
@@ -33,18 +33,20 @@ export const metadata: Metadata = {
     "executive wellness",
     "heart-brain coherence",
     "premium wellness",
+    "emotional healing",
+    "Moroccan wellness",
   ],
   openGraph: {
-    title: "Atlas Longevity | Premium Wellness & Longevity Coaching",
+    title: "Naya's Wellness | Longevity · Biohacking · Emotional healing · Moroccan wellness",
     description:
       "Reclaim vitality, emotional freedom, and peak performance through science-informed wellness and immersive Moroccan retreats.",
     type: "website",
     locale: "en_US",
-    url: "https://atlas-longevity.vercel.app",
+    url: "https://nayas-wellness.vercel.app",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Atlas Longevity | Premium Wellness & Longevity Coaching",
+    title: "Naya's Wellness | Longevity · Biohacking · Emotional healing · Moroccan wellness",
     description:
       "Reclaim vitality, emotional freedom, and peak performance through science-informed wellness and immersive Moroccan retreats.",
   },

@@ -1,6 +1,6 @@
-# Atlas Longevity — Premium Wellness Landing Page
+# Naya's Wellness — Premium Wellness Landing Page
 
-A conversion-focused, mobile-first landing page for **Atlas Longevity**, built with **Next.js 16**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
+A conversion-focused, mobile-first landing page for **Naya's Wellness**, built with **Next.js 16**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
 
 ## What this site does
 
@@ -32,6 +32,7 @@ Single-page showcase designed to turn visitors into contacts:
 - Background: **Warm Sand** `#F5EFE3`
 - Secondary: **Atlas Sage** `#7C9A6D`
 - Text: **Deep Ink** `#0F172A`
+- Brand tagline: **Longevity · Biohacking · Emotional healing · Moroccan wellness**
 
 ## Before going live — update these placeholders
 
@@ -48,7 +49,7 @@ const links = {
 };
 ```
 
-Also replace the founder photo placeholder by adding an image to `public/images/asmae.jpg` and updating `components/Bio.tsx`.
+Also replace the founder photo by adding an image to `public/images/asmae.png`.
 
 ## Local installation and commands
 
@@ -88,13 +89,13 @@ Then create the repository and push:
 cd /Users/asmaehajji/Documents/Projects/Nayas-Wellness/atlas-longevity
 
 # Create the public GitHub repo
-gh repo create atlas-longevity --public --source=. --remote=origin --push
+gh repo create nayas-wellness --public --source=. --remote=origin --push
 ```
 
 If the repo already exists on GitHub:
 
 ```bash
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/atlas-longevity.git
+git remote add origin https://github.com/YOUR_GITHUB_USERNAME/nayas-wellness.git
 git branch -M main
 git push -u origin main
 ```
@@ -115,7 +116,7 @@ vercel --prod
 
 1. Push the code to GitHub.
 2. Go to [vercel.com/new](https://vercel.com/new).
-3. Import the `atlas-longevity` repository.
+3. Import the `nayas-wellness` repository.
 4. Keep the default framework preset (`Next.js`).
 5. Click **Deploy**.
 
@@ -143,7 +144,7 @@ atlas-longevity/
 ├── lib/
 │   └── content.ts        # All copy, links, and constants
 ├── public/
-│   └── images/             # Add founder photo here
+│   └── images/             # Founder photo
 ├── next.config.ts
 ├── package.json
 └── README.md
@@ -151,4 +152,4 @@ atlas-longevity/
 
 ## License
 
-Private — for Atlas Longevity / Asmae Hajji.
+Private — for Naya's Wellness / Asmae Hajji.

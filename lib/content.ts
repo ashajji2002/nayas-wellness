@@ -1,6 +1,6 @@
 // Placeholder links — update these before launching.
 export const links = {
-  whatsapp: "https://wa.me/13212039535?text=Hi%20Asmae%2C%20I%20would%20like%20to%20learn%20more%20about%20Atlas%20Longevity.",
+  whatsapp: "https://wa.me/13212039535?text=Hi%20Asmae%2C%20I%20would%20like%20to%20learn%20more%20about%20Naya's%20Wellness.",
   whatsappCta: "https://wa.me/13212039535?text=Hi%20Asmae%2C%20I%20am%20ready%20to%20book%20a%20discovery%20call.",
   calendly: "https://calendly.com/YOUR_USERNAME/discovery", // TODO: update with your Calendly link
   stripe: "https://buy.stripe.com/YOUR_PAYMENT_LINK", // TODO: update with your Stripe payment link
@@ -10,8 +10,8 @@ export const links = {
 } as const;
 
 export const brand = {
-  name: "Atlas Longevity",
-  tagline: "Premium Wellness & Longevity Coaching",
+  name: "Naya's Wellness",
+  tagline: "Longevity · Biohacking · Emotional healing · Moroccan wellness",
   founderName: "Asmae Hajji",
   founderTitle: "Cardiac Sonographer · FDN Practitioner · Longevity Coach",
   location: "Florida, USA",
@@ -136,7 +136,7 @@ export const faq = {
   headline: "Common questions",
   questions: [
     {
-      q: "Who is Atlas Longevity for?",
+      q: "Who is Naya's Wellness for?",
       a: "Successful professionals, executives, entrepreneurs, and healthcare leaders aged 40–65 who want to optimize energy, resilience, metabolic health, and longevity through personalized, high-touch coaching.",
     },
     {
@@ -186,9 +186,9 @@ export const contact = {
 } as const;
 
 export const footer = {
-  headline: "Atlas Longevity",
-  tagline: "Modern science. Moroccan soul. Timeless vitality.",
+  headline: "Naya's Wellness",
+  tagline: "Longevity · Biohacking · Emotional healing · Moroccan wellness",
   disclaimer:
     "The content on this site is for educational and informational purposes only and does not constitute medical advice. Always consult a qualified healthcare provider for personal medical decisions.",
-  copyright: `© ${new Date().getFullYear()} Atlas Longevity. All rights reserved.`,
+  copyright: `© ${new Date().getFullYear()} Naya's Wellness. All rights reserved.`,
 } as const;

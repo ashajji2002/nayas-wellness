@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { bio, brand, links } from "@/lib/content";
 
 export default function Bio() {
@@ -5,32 +6,17 @@ export default function Bio() {
     <section id="about" className="bg-warm-sand py-16 md:py-24">
       <div className="mx-auto max-w-6xl px-5">
         <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
-          {/* Placeholder portrait */}
+          {/* Founder portrait */}
           <div className="order-1 lg:order-2">
-            <div className="relative mx-auto aspect-[3/4] w-full max-w-md overflow-hidden rounded-2xl bg-royal-blue lg:max-w-none">
-              <div className="absolute inset-0 bg-gradient-to-tr from-royal-blue via-atlas-sage/20 to-golden-amber/20" />
-              <div className="absolute inset-0 flex flex-col items-center justify-center p-8 text-center text-snow">
-                <div className="mb-5 inline-flex h-20 w-20 items-center justify-center rounded-full border border-golden-amber/50 bg-snow/10">
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.2"
-                    className="h-10 w-10 text-golden-amber"
-                  >
-                    <circle cx="12" cy="8" r="5" />
-                    <path d="M3 21c0-5 4-9 9-9s9 4 9 9" />
-                  </svg>
-                </div>
-                <p className="font-serif text-xl">{brand.founderName}</p>
-                <p className="mt-1 text-sm font-light uppercase tracking-widest text-golden-amber">
-                  {brand.founderTitle}
-                </p>
-                <p className="mt-4 text-xs text-snow/70">
-                  Replace this placeholder with your professional photo in
-                  public/images/asmae.jpg
-                </p>
-              </div>
+            <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-2xl bg-royal-blue lg:max-w-none">
+              <Image
+                src="/images/asmae.png"
+                alt={`${brand.founderName} — ${brand.founderTitle}`}
+                fill
+                className="object-cover object-top"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                priority
+              />
             </div>
           </div>
 
