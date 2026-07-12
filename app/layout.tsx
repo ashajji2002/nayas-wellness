@@ -20,6 +20,11 @@ export const metadata: Metadata = {
   title: "Atlas Longevity | Premium Wellness & Longevity Coaching",
   description:
     "Atlas Longevity helps successful professionals reclaim vitality, emotional freedom, and peak performance through Functional Diagnostic Nutrition, biohacking, heart-brain coherence, and luxury Morocco wellness retreats.",
+  icons: {
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
+    apple: "/favicon.svg",
+  },
   keywords: [
     "longevity coaching",
     "functional diagnostic nutrition",
