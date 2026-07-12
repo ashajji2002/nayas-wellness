@@ -1,36 +1,154 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Atlas Longevity — Premium Wellness Landing Page
 
-## Getting Started
+A conversion-focused, mobile-first landing page for **Atlas Longevity**, built with **Next.js 16**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
 
-First, run the development server:
+## What this site does
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Single-page showcase designed to turn visitors into contacts:
+
+- Hero with main promise and dual CTAs
+- Problem + audience section
+- 4-step method section
+- 3 clickable service cards
+- Founder bio with credibility markers
+- Short testimonial / result
+- FAQ accordion (5 questions)
+- Contact section with WhatsApp, Calendly, and Stripe
+- Footer with link to main website
+
+## Tech stack
+
+- **Framework:** Next.js 16 App Router
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS v4
+- **Fonts:** Playfair Display (headings) + Montserrat (body) via `next/font/google`
+- **Deployment:** Vercel (static export)
+- **No backend required**
+
+## Visual identity
+
+- Primary: **Royal Blue** `#1E3A8A`
+- Accent: **Golden Amber** `#F4B400`
+- Background: **Warm Sand** `#F5EFE3`
+- Secondary: **Atlas Sage** `#7C9A6D`
+- Text: **Deep Ink** `#0F172A`
+
+## Before going live — update these placeholders
+
+Open `lib/content.ts` and replace:
+
+```ts
+const links = {
+  whatsapp: "https://wa.me/13212039535?text=...",     // ✅ already set
+  calendly: "https://calendly.com/YOUR_USERNAME/discovery", // TODO
+  stripe: "https://buy.stripe.com/YOUR_PAYMENT_LINK",        // TODO
+  mainWebsite: "https://www.YOUR_DOMAIN.com",                // TODO
+  instagram: "https://instagram.com/YOUR_HANDLE",            // optional
+  linkedin: "https://linkedin.com/in/YOUR_PROFILE",            // optional
+};
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Also replace the founder photo placeholder by adding an image to `public/images/asmae.jpg` and updating `components/Bio.tsx`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Local installation and commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# 1. Enter the project folder
+cd /Users/asmaehajji/Documents/Projects/Nayas-Wellness/atlas-longevity
 
-## Learn More
+# 2. Install dependencies
+npm install
 
-To learn more about Next.js, take a look at the following resources:
+# 3. Run the development server
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+# Build for production
+npm run build
+
+# Start the production build locally
+npm run start
+```
+
+## GitHub repository setup
+
+If you haven't authenticated `gh` yet:
+
+```bash
+gh auth login
+# Follow the prompts (choose HTTPS, login with a browser)
+```
+
+Then create the repository and push:
+
+```bash
+cd /Users/asmaehajji/Documents/Projects/Nayas-Wellness/atlas-longevity
+
+# Create the public GitHub repo
+gh repo create atlas-longevity --public --source=. --remote=origin --push
+```
+
+If the repo already exists on GitHub:
+
+```bash
+git remote add origin https://github.com/YOUR_GITHUB_USERNAME/atlas-longevity.git
+git branch -M main
+git push -u origin main
+```
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Option A — Vercel CLI
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+# Install Vercel CLI if needed
+npm i -g vercel
+
+# Deploy
+vercel --prod
+```
+
+### Option B — GitHub + Vercel dashboard
+
+1. Push the code to GitHub.
+2. Go to [vercel.com/new](https://vercel.com/new).
+3. Import the `atlas-longevity` repository.
+4. Keep the default framework preset (`Next.js`).
+5. Click **Deploy**.
+
+Vercel will automatically detect `next.config.ts` and deploy the static export.
+
+## Project structure
+
+```
+atlas-longevity/
+├── app/
+│   ├── globals.css       # Tailwind v4 theme + custom colors
+│   ├── layout.tsx        # Fonts + SEO metadata
+│   └── page.tsx            # Landing page composition
+├── components/
+│   ├── Header.tsx
+│   ├── Hero.tsx
+│   ├── Problem.tsx
+│   ├── Method.tsx
+│   ├── Services.tsx
+│   ├── Bio.tsx
+│   ├── Testimonial.tsx
+│   ├── FAQ.tsx
+│   ├── Contact.tsx
+│   └── Footer.tsx
+├── lib/
+│   └── content.ts        # All copy, links, and constants
+├── public/
+│   └── images/             # Add founder photo here
+├── next.config.ts
+├── package.json
+└── README.md
+```
+
+## License
+
+Private — for Atlas Longevity / Asmae Hajji.
