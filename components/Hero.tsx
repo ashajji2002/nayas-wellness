@@ -8,9 +8,16 @@ export default function Hero() {
     <section className="relative overflow-hidden bg-warm-sand">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-2 md:items-center md:py-24 lg:py-32">
         <div className="order-2 md:order-1">
-          <p className="mb-4 text-xs font-semibold uppercase tracking-widest text-atlas-sage">
-            Premium Wellness & Longevity
-          </p>
+          <div className="mb-6 w-48 md:w-56">
+            <Image
+              src="/images/logo-full.png"
+              alt="Naya's Wellness — Longevity · Healing · Freedom"
+              width={224}
+              height={224}
+              className="h-auto w-full"
+              priority
+            />
+          </div>
           <h1 className="font-serif text-4xl font-medium leading-[1.15] text-royal-blue md:text-5xl lg:text-6xl">
             {hero.headline}
           </h1>

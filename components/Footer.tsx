@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { footer, brand, links } from "@/lib/content";
 
@@ -7,13 +8,16 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl px-5">
         <div className="grid gap-10 md:grid-cols-2">
           <div>
-            <Link
-              href="/"
-              className="font-serif text-2xl font-semibold tracking-tight text-snow"
-            >
-              {brand.name}
+            <Link href="/" className="inline-block w-44 md:w-52">
+              <Image
+                src="/images/logo-full.png"
+                alt={brand.name}
+                width={208}
+                height={208}
+                className="h-auto w-full"
+              />
             </Link>
-            <p className="mt-2 text-sm text-snow/70">{footer.tagline}</p>
+            <p className="mt-3 text-sm text-snow/70">{footer.tagline}</p>
           </div>
 
           <div className="flex flex-col gap-3 md:items-end">
