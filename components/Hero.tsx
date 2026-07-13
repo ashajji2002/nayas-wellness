@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { hero, links } from "@/lib/content";
 
 export default function Hero() {
@@ -39,30 +40,15 @@ export default function Hero() {
 
         <div className="order-1 md:order-2">
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl bg-royal-blue md:aspect-square">
-            <div className="absolute inset-0 bg-gradient-to-br from-royal-blue via-atlas-sage/30 to-golden-amber/30" />
-            <div className="absolute inset-0 flex items-center justify-center p-8 text-center">
-              <div>
-                <div className="mx-auto mb-6 h-24 w-24 rounded-full border-2 border-golden-amber/50 bg-snow/10 p-5">
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.2"
-                    className="h-full w-full text-golden-amber"
-                  >
-                    <path d="M12 2C7 7 4 10 4 14a8 8 0 1 0 16 0c0-4-3-7-8-12z" />
-                    <path d="M12 6v12" />
-                    <path d="M9 10s1.5 2 3 2 3-2 3-2" />
-                  </svg>
-                </div>
-                <p className="font-serif text-2xl text-snow md:text-3xl">
-                  Atlas Mountains
-                </p>
-                <p className="mt-2 text-sm font-light uppercase tracking-widest text-golden-amber">
-                  Morocco · Florida · Global
-                </p>
-              </div>
-            </div>
+            <Image
+              src="/images/hero.png"
+              alt="Luxury Moroccan wellness retreat at sunset by the Atlantic coast"
+              fill
+              className="object-cover"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              priority
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-royal-blue/40 via-transparent to-transparent" />
           </div>
         </div>
       </div>
